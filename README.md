@@ -1,5 +1,7 @@
 # taller08-2bim
 
+# Integrantes
+PUGLLA QUEZADA EDISON RAMIRO, BRICEÑO CASTILLO LUIS STEEVEN
 ### Problema01 (for)
 Genere una solución en lenguaje java que dé como salida lo siguiente.
 
