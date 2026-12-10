@@ -15,29 +15,16 @@ public class Problema02 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-        double celcius = 0;
+        double celcius ;
         String cadenaFinal = "";
-        int a;
-        
-        cadenaFinal = String.format ("%sOperacion\n"
-        ,cadenaFinal);            
-      
-        for (int i = 20; i < 101; i += 4) {
-            celcius = 5/9*(i - 32);
-            cadenaFinal = String.format("%s(%d)\n", cadenaFinal,i);
+
+        for (int a = 0, i = 20; i <= 100; a++, i += 4) {
+            celcius = (5.0 / 9.0) * (i - 32);
+            cadenaFinal = String.format("%sOperacion(%s) Fahrenheit: %.2f==========>Celcius:%.2f\n", cadenaFinal, a, i, celcius);
         }
-        cadenaFinal = String.format ("%s\nLa suma es:%.2f",cadenaFinal,celcius);
-        
-        cadenaFinal = String.format ("%s\nCiclo con incremente de contador de 3 en 3\n"
-        ,cadenaFinal);            
-        
-        for (int i = 0; i < 10; i += 3) {
-            celcius = celcius + i ;
-            cadenaFinal = String.format("%s%d\n",cadenaFinal,i);
-        }
-        cadenaFinal = String.format ("%s\nLa suma es:%d",cadenaFinal,celcius);
-        
+
         System.out.printf("%s", cadenaFinal);
     }
-    
-    }
+
+}
+
